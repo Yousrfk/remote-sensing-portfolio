@@ -89,7 +89,7 @@ Post-event:
 - RGB false-color composite generation
 - Pre-event and post-event comparison
 
-![PolSAR Comparison](images/polsar_comparison.png)
+![PolSAR Comparison](Images/polsar_comparison.png)
 
 ### 4.2. InSAR Processing
 
