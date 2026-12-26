@@ -202,7 +202,7 @@ Both optical references provided 100% valid
 coverage over the three validation sites after
 the applied masking procedures.
 
-![Optical Validation](Image/optical_validation.png)
+![Optical Validation](Images/optical_validation.png)
 
 The optical comparison did not conclusively
 confirm standing floodwater at the selected sites.
