@@ -28,7 +28,7 @@ Google Colab, and the Alaska Satellite Facility
 - Study area: 225.28 km²
 - Approximate dimensions: 15 × 15 km
 
-![Study Area](images/study_area.png)
+![Study Area](Images/study_area.png)
 
 ## 3. Satellite Data
 
@@ -111,7 +111,7 @@ Processing parameters:
 The resulting GeoTIFF files were clipped to the
 study area and imported into Google Earth Engine.
 
-![InSAR Results](images/insar_comparison.png)
+![InSAR Results](Images/insar_comparison.png)
 
 ### 4.3. Combined Flood Detection
 
@@ -132,7 +132,7 @@ The selected flood detection criteria were:
 Permanent water was identified using the JRC
 Global Surface Water seasonality dataset.
 
-![Combined Analysis](images/combined_analysis.png)
+![Combined Analysis](Images/combined_analysis.png)
 
 ### 4.4. Threshold Sensitivity Analysis
 
@@ -144,7 +144,7 @@ Three classification scenarios were evaluated.
 | Selected | -3.0 dB | -3.0 dB | 0.30 | 1.028 |
 | More restrictive | -4.0 dB | -4.0 dB | 0.25 | 0.515 |
 
-![Threshold Selection](images/damage_histograms.png)
+![Threshold Selection](Images/damage_histograms.png)
 
 ## 5. Results
 
@@ -165,7 +165,7 @@ nature of backscatter and coherence observations,
 but does not independently establish an improvement
 in classification accuracy.
 
-![Final Flood Map](images/final_flood_map.png)
+![Final Flood Map](Images/final_flood_map.png)
 
 ### Map Legend
 
@@ -202,7 +202,7 @@ Both optical references provided 100% valid
 coverage over the three validation sites after
 the applied masking procedures.
 
-![Optical Validation](images/optical_validation.png)
+![Optical Validation](Image/optical_validation.png)
 
 The optical comparison did not conclusively
 confirm standing floodwater at the selected sites.
